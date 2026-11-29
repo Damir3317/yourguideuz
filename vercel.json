@@ -25,7 +25,13 @@
     {"source": "/articles/ru/travel-guide.html", "destination": "/ru/travel-guide", "statusCode": 301},
     {"source": "/articles/en/seven-lakes-tajikistan.html", "destination": "/travel-guide/seven-lakes-tajikistan", "statusCode": 301},
     {"source": "/articles/ru/sem-ozer-tadzhikistana.html", "destination": "/ru/travel-guide/sem-ozer-tadzhikistana", "statusCode": 301},
-    {"source": "/travel-guide.html", "destination": "/travel-guide", "statusCode": 301}
+    {"source": "/travel-guide.html", "destination": "/travel-guide", "statusCode": 301},
+    {"source": "/ru/index.html", "destination": "/ru", "statusCode": 301},
+    {"source": "/ru/tours.html", "destination": "/ru/tours", "statusCode": 301},
+    {"source": "/ru/services.html", "destination": "/ru/services", "statusCode": 301},
+    {"source": "/ru/workshops.html", "destination": "/ru/workshops", "statusCode": 301},
+    {"source": "/ru/reviews.html", "destination": "/ru/reviews", "statusCode": 301},
+    {"source": "/ru/contact.html", "destination": "/ru/contact", "statusCode": 301}
   ],
   "rewrites": [
     {"source": "/tours", "destination": "/tours.html"},
@@ -40,6 +46,13 @@
     {"source": "/travel-guide/why-visit-uzbekistan", "destination": "/articles/en/why-visit-uzbekistan.html"},
     {"source": "/ru/travel-guide/pochemu-stoit-posetit-uzbekistan", "destination": "/articles/ru/pochemu-stoit-posetit-uzbekistan.html"},
     {"source": "/travel-guide/seven-lakes-tajikistan", "destination": "/articles/en/seven-lakes-tajikistan.html"},
-    {"source": "/ru/travel-guide/sem-ozer-tadzhikistana", "destination": "/articles/ru/sem-ozer-tadzhikistana.html"}
+    {"source": "/ru/travel-guide/sem-ozer-tadzhikistana", "destination": "/articles/ru/sem-ozer-tadzhikistana.html"},
+    {"source": "/ru", "destination": "/ru/index.html"},
+    {"source": "/ru/", "destination": "/ru/index.html"},
+    {"source": "/ru/tours", "destination": "/ru/tours.html"},
+    {"source": "/ru/services", "destination": "/ru/services.html"},
+    {"source": "/ru/workshops", "destination": "/ru/workshops.html"},
+    {"source": "/ru/reviews", "destination": "/ru/reviews.html"},
+    {"source": "/ru/contact", "destination": "/ru/contact.html"}
   ]
 }

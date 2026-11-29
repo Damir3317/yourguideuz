@@ -3,6 +3,8 @@
 import json, math, os, re, sys
 from html import escape
 from PIL import Image
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "i18n"))
+from ru_pages import localize_links
 
 SCR = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(SCR, "..", ".."))
@@ -432,6 +434,8 @@ def render(lang, ga, header, tail):
 </main>
 
 {tail}'''
+    if lang == "ru":
+        page = localize_links(page)
     return page, dict(words=words, minutes=minutes)
 
 def main():

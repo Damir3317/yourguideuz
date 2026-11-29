@@ -8,7 +8,9 @@ travel-guide.html is the source of truth: write/edit it in English with
 data-en / data-ru attributes; this script resolves every data-ru string into
 real static Russian text so the Russian URL is fully indexable.
 """
-import os, re
+import os, re, sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "i18n"))
+from ru_pages import localize_links
 from html import escape, unescape
 
 SCR = os.path.dirname(os.path.abspath(__file__))
@@ -60,6 +62,7 @@ def to_russian(s):
     s = s.replace(f'<link rel="canonical" href="{SITE + EN_PATH}">', f'<link rel="canonical" href="{SITE + RU_PATH}">', 1)
     # Travel Guide links stay inside the Russian section
     s = s.replace('href="/travel-guide"', f'href="{RU_PATH}"')
+    s = localize_links(s)
     # header language buttons: Russian is the active one
     s = s.replace('data-lang="en" class="active"', 'data-lang="en"')
     s = re.sub(r'data-lang="ru">', 'data-lang="ru" class="active">', s)

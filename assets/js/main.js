@@ -81,7 +81,7 @@
       else if (/^https:\/\/t\.me\//i.test(href)) trackContactClick("telegram");
       else if (/^tel:/i.test(href)) trackContactClick("phone");
       else if (/^mailto:/i.test(href)) trackContactClick("email");
-      else if (href === "/contact" && link.classList.contains("btn")) trackContactClick("booking_button");
+      else if ((href === "/contact" || href === "/ru/contact") && link.classList.contains("btn")) trackContactClick("booking_button");
     });
   }
 
@@ -94,6 +94,18 @@
     // swap the text in place (same structure on both), keeping the reading
     // position; a full page load is the fallback.
     var fixed = document.body.hasAttribute("data-fixed-lang") ? document.documentElement.getAttribute("lang") : null;
+    // A visitor who chose Russian before and now enters the site from outside
+    // on an English page is sent to the Russian version of the same page.
+    // Navigation inside the site never redirects (so the EN button still works).
+    if (fixed === "en" && stored === "ru") {
+      var fromSite = false;
+      try { fromSite = !!document.referrer && new URL(document.referrer).origin === window.location.origin; } catch (e) {}
+      var ruPath = alternatePath("ru");
+      if (!fromSite && ruPath && ruPath !== window.location.pathname) {
+        window.location.replace(ruPath + window.location.search + window.location.hash);
+        return;
+      }
+    }
     var lang = fixed || stored || "en";
     applyLanguage(lang);
     if (fixed) {
@@ -658,7 +670,7 @@
     var tgLink = modal.querySelector("[data-contact-telegram]");
     var waLink = modal.querySelector("[data-contact-whatsapp]");
     var closeButtons = modal.querySelectorAll("[data-modal-close]");
-    var triggers = document.querySelectorAll('a.btn[href="/contact"]');
+    var triggers = document.querySelectorAll('a.btn[href="/contact"], a.btn[href="/ru/contact"]');
 
     var BOOK_PREFIX = { en: "Hello YourGuideUz! I'd like to book: ", ru: "Здравствуйте, YourGuideUz! Хочу забронировать: " };
     var DEFAULT_MSG = { en: "Hello YourGuideUz! I'd like to plan a trip.", ru: "Здравствуйте, YourGuideUz! Хочу спланировать поездку." };
