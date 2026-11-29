@@ -1,5 +1,17 @@
 {
   "redirects": [
+    {"source": "/index.html", "has": [{"type": "host", "value": "yourguideuz.vercel.app"}], "destination": "https://yourguideuz.com/", "statusCode": 301},
+    {"source": "/tours.html", "has": [{"type": "host", "value": "yourguideuz.vercel.app"}], "destination": "https://yourguideuz.com/tours", "statusCode": 301},
+    {"source": "/services.html", "has": [{"type": "host", "value": "yourguideuz.vercel.app"}], "destination": "https://yourguideuz.com/services", "statusCode": 301},
+    {"source": "/workshops.html", "has": [{"type": "host", "value": "yourguideuz.vercel.app"}], "destination": "https://yourguideuz.com/workshops", "statusCode": 301},
+    {"source": "/reviews.html", "has": [{"type": "host", "value": "yourguideuz.vercel.app"}], "destination": "https://yourguideuz.com/reviews", "statusCode": 301},
+    {"source": "/contact.html", "has": [{"type": "host", "value": "yourguideuz.vercel.app"}], "destination": "https://yourguideuz.com/contact", "statusCode": 301},
+    {"source": "/articles/en/why-visit-uzbekistan.html", "has": [{"type": "host", "value": "yourguideuz.vercel.app"}], "destination": "https://yourguideuz.com/travel-guide/why-visit-uzbekistan", "statusCode": 301},
+    {"source": "/articles/ru/pochemu-stoit-posetit-uzbekistan.html", "has": [{"type": "host", "value": "yourguideuz.vercel.app"}], "destination": "https://yourguideuz.com/ru/travel-guide/pochemu-stoit-posetit-uzbekistan", "statusCode": 301},
+    {"source": "/articles/ru/travel-guide.html", "has": [{"type": "host", "value": "yourguideuz.vercel.app"}], "destination": "https://yourguideuz.com/ru/travel-guide", "statusCode": 301},
+    {"source": "/articles/en/seven-lakes-tajikistan.html", "has": [{"type": "host", "value": "yourguideuz.vercel.app"}], "destination": "https://yourguideuz.com/travel-guide/seven-lakes-tajikistan", "statusCode": 301},
+    {"source": "/articles/ru/sem-ozer-tadzhikistana.html", "has": [{"type": "host", "value": "yourguideuz.vercel.app"}], "destination": "https://yourguideuz.com/ru/travel-guide/sem-ozer-tadzhikistana", "statusCode": 301},
+    {"source": "/travel-guide.html", "has": [{"type": "host", "value": "yourguideuz.vercel.app"}], "destination": "https://yourguideuz.com/travel-guide", "statusCode": 301},
     {"source": "/", "has": [{"type": "host", "value": "yourguideuz.vercel.app"}], "destination": "https://yourguideuz.com/", "statusCode": 301},
     {"source": "/:path*", "has": [{"type": "host", "value": "yourguideuz.vercel.app"}], "destination": "https://yourguideuz.com/:path*", "statusCode": 301},
     {"source": "/index.html", "destination": "/", "statusCode": 301},
